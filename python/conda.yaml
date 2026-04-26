@@ -1,0 +1,7 @@
+name: mlflow-examples
+channels:
+  - defaults
+dependencies:
+  - python=3.8
+  - pip:
+    - mlflow>=1.30.0

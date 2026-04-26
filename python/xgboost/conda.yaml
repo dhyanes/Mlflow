@@ -1,0 +1,9 @@
+name: mlflow-examples-xgboost
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pip:
+    - mlflow>=2.4.2
+    - xgboost>=1.7.4
+    - scikit-learn
